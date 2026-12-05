@@ -1,0 +1,83 @@
+
+:root {
+    /* ========================================
+       AN24 - BRAND COLORS
+    ======================================== */
+
+    --color-primary: #2679F5;
+    --color-primary-dark: #1557C0;
+    --color-primary-light: #60A5FA;
+
+    --color-secondary: #C5D0DF;
+    --color-accent: #8BB8FF;
+
+    /* ========================================
+       BACKGROUNDS
+    ======================================== */
+
+    --color-background: #080D18;
+    --color-background-secondary: #0B1220;
+
+    --color-surface: #111D32;
+    --color-surface-light: #192438;
+    --color-surface-hover: #202F48;
+
+    /* ========================================
+       TEXT COLORS
+    ======================================== */
+
+    --color-text: #FFFFFF;
+    --color-text-secondary: #AAB7CC;
+    --color-text-muted: #748198;
+    --color-text-inverse: #080D18;
+
+    /* ========================================
+       BORDERS
+    ======================================== */
+
+    --color-border: rgba(255, 255, 255, 0.10);
+    --color-border-light: rgba(255, 255, 255, 0.16);
+    --color-border-blue: rgba(38, 121, 245, 0.35);
+
+    /* ========================================
+       GRADIENTS
+    ======================================== */
+
+    --gradient-primary: linear-gradient(
+        135deg,
+        #2679F5 0%,
+        #60A5FA 100%
+    );
+
+    --gradient-background: linear-gradient(
+        135deg,
+        #080D18 0%,
+        #111D32 100%
+    );
+
+    --gradient-glow: radial-gradient(
+        circle,
+        rgba(38, 121, 245, 0.25) 0%,
+        transparent 70%
+    );
+
+    /* ========================================
+       GLASS EFFECTS
+    ======================================== */
+
+    --glass-background: rgba(17, 29, 50, 0.72);
+    --glass-border: rgba(255, 255, 255, 0.12);
+    --glass-blur: 20px;
+
+    /* ========================================
+       SHADOWS
+    ======================================== */
+
+    --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.20);
+
+    --shadow-card: 0 20px 60px rgba(0, 0, 0, 0.30);
+
+    --shadow-glow: 0 0 35px rgba(38, 121, 245, 0.25);
+
+    --shadow-glow-strong: 0 0 60px rgba(38, 121, 245, 0.40);
+}

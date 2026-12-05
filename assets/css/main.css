@@ -1,0 +1,47 @@
+
+/* ========================================
+   AN24 - MAIN STYLESHEET
+======================================== */
+
+/* 01. Design System */
+@import url("./theme.css");
+@import url("./variables.css");
+
+/* 02. Foundation */
+@import url("./reset.css");
+@import url("./typography.css");
+@import url("./layout.css");
+
+/* 03. Components */
+@import url("./components/navbar.css");
+@import url("./components/buttons.css");
+@import url("./components/cards.css");
+@import url("./components/forms.css");
+@import url("./components/footer.css");
+@import url("./components/cursor.css");
+@import url("./components/preloader.css");
+@import url("./sections/contact.css");
+@import url("./components/whatsapp.css");
+
+/* 04. Sections */
+@import url("./sections/hero.css");
+@import url("./sections/services.css");
+@import url("./sections/products.css");
+@import url("./sections/projects.css");
+@import url("./sections/process.css");
+@import url("./sections/about.css");
+@import url("./sections/pricing.css");
+@import url("./sections/testimonials.css");
+@import url("./sections/faq.css");
+@import url("./sections/contact.css");
+@import url("./sections/custom-solutions.css");
+@import url("./sections/social.css");
+@import url("./sections/footer.css");
+
+/* 05. Animations */
+@import url("./animations/transitions.css");
+@import url("./animations/effects.css");
+@import url("./animations/scroll-effects.css");
+
+/* 06. Responsive */
+@import url("./responsive.css");

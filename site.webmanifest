@@ -1,0 +1,12 @@
+
+{
+    "name": "AN24 | Soluciones Digitales",
+    "short_name": "AN24",
+    "description": "Desarrollo web, software a medida y soluciones digitales para empresas y negocios.",
+    "lang": "es-PE",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#080D18",
+    "theme_color": "#080D18"
+}

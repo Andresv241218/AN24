@@ -1,0 +1,1254 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- CONFIGURACIÓN GENERAL -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="AN24">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#080D18">
+
+    <!-- SEO PRINCIPAL -->
+    <title>AN24 | Desarrollo Web, Software a Medida y Soluciones Digitales</title>
+
+    <meta
+        name="description"
+        content="En AN24 diseñamos y desarrollamos páginas web, software a medida, tiendas virtuales y soluciones digitales para empresas y negocios."
+    >
+    <link rel="manifest" href="site.webmanifest">
+    <link
+        rel="canonical"
+        href="https://andresv241218.github.io/AN24/"
+    >
+
+    <!-- OPEN GRAPH: FACEBOOK, WHATSAPP Y LINKEDIN -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_PE">
+    <meta property="og:site_name" content="AN24">
+
+    <meta
+        property="og:title"
+        content="AN24 | Desarrollo Web y Soluciones Digitales"
+    >
+
+    <meta
+        property="og:description"
+        content="Transformamos ideas en soluciones digitales. Desarrollo web, software a medida y tecnología para impulsar negocios."
+    >
+
+    <meta
+        property="og:url"
+        content="https://andresv241218.github.io/AN24/"
+    >
+
+    <meta
+        property="og:image"
+        content="https://andresv241218.github.io/AN24/assets/img/logo/logo.png"
+    >
+
+    <meta property="og:image:alt" content="AN24 - Soluciones digitales">
+
+    <!-- TWITTER / X -->
+    <meta name="twitter:card" content="summary">
+    <meta
+        name="twitter:title"
+        content="AN24 | Desarrollo Web y Soluciones Digitales"
+    >
+    <meta
+        name="twitter:description"
+        content="Tecnología, diseño e innovación para impulsar negocios."
+    >
+    <meta
+        name="twitter:image"
+        content="https://andresv241218.github.io/AN24/assets/img/logo/logo.png"
+    >
+
+    <!-- FAVICON -->
+    <link rel="icon" href="assets/img/logo/favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="assets/img/logo/logo.png">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- LUCIDE ICONS -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- GSAP ANIMATIONS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js"></script>
+
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+
+    <!-- MAIN JAVASCRIPT -->
+    <script type="module" src="assets/js/main.js"></script>
+</head>
+
+
+<body>
+
+
+<!-- PRELOADER AN24 -->
+<div class="preloader" id="preloader" aria-hidden="true">
+
+    <div class="preloader__content">
+
+        <div class="preloader__brand">
+            <img
+                src="assets/img/logo/logo.png"
+                alt=""
+                class="preloader__logo"
+                width="180"
+                height="65"
+            >
+        </div>
+
+        <div class="preloader__line">
+            <span></span>
+        </div>
+
+        <p class="preloader__message">
+            Construyendo nuevas posibilidades
+        </p>
+
+        <span class="preloader__version">
+            DIGITAL EXPERIENCES
+        </span>
+
+    </div>
+
+</div>
+
+
+    <!-- NAVBAR -->
+    <header class="site-header" id="site-header">
+        <nav class="navbar" aria-label="Navegación principal">
+
+          <a href="#inicio" class="navbar__logo" aria-label="AN24 - Inicio">
+           <img
+            src="assets/img/logo/logo.png"
+            alt="AN24 - Desarrollo de soluciones digitales"
+            class="navbar__logo-img"
+            width="140"
+            height="50">
+          </a>
+            <div class="navbar__links" id="navbar-links">
+                <a href="#inicio" class="navbar__link active">Inicio</a>
+                <a href="#servicios" class="navbar__link">Servicios</a>
+                <a href="#productos" class="navbar__link">Soluciones</a>
+                <a href="#proyectos" class="navbar__link">Proyectos</a>
+                <a href="#nosotros" class="navbar__link">Nosotros</a>
+                <a href="#soluciones" class="navbar__link">Soluciones a medida</a>
+                <a href="#redes" class="navbar__link">Redes</a>
+            </div>
+
+            <a href="#contacto" class="navbar__cta">
+                Hablemos
+                <i data-lucide="arrow-up-right"></i>
+            </a>
+
+            <button class="navbar__toggle" id="menu-toggle"
+                    aria-label="Abrir menú" aria-expanded="false"
+                    aria-controls="navbar-links">
+                <i data-lucide="menu"></i>
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+
+            <div class="hero__background">
+                <div class="hero__glow hero__glow--one"></div>
+                <div class="hero__glow hero__glow--two"></div>
+                <div class="hero__grid"></div>
+            </div>
+
+            <div class="container hero__container">
+
+                <div class="hero__content">
+
+                    <div class="hero__eyebrow">
+                        <span class="hero__status"></span>
+                        TECNOLOGÍA · DISEÑO · INNOVACIÓN
+                    </div>
+
+                    <h1 class="hero__title">
+                        Transformamos
+                        <span>ideas</span> en
+                        <span class="hero__title-gradient">
+                            soluciones digitales.
+                        </span>
+                    </h1>
+
+                    <p class="hero__description">
+                        Diseñamos y desarrollamos experiencias digitales
+                        y soluciones de software que ayudan a las empresas
+                        a crecer, optimizar procesos y avanzar.
+                    </p>
+
+                    <div class="hero__actions">
+                        <a href="#contacto" class="button button--primary">
+                            Hablemos de tu proyecto
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+
+                        <a href="#proyectos" class="button button--secondary">
+                            Explorar proyectos
+                            <i data-lucide="arrow-down-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero__trust">
+                        <span>Soluciones para negocios que quieren avanzar.</span>
+                    </div>
+
+                </div>
+
+                <div class="hero__visual" id="hero-visual">
+
+                    <div class="hero__orb hero__orb--outer"></div>
+                    <div class="hero__orb hero__orb--inner"></div>
+
+                    <div class="hero-card hero-card--main">
+                        <div class="hero-card__top">
+                            <span class="hero-card__dot"></span>
+                            <span>AN24 DIGITAL SYSTEMS</span>
+                            <i data-lucide="command"></i>
+                        </div>
+
+
+                        <div class="hero-card__center">
+                         <img src="assets/img/logo/logo.png" alt="AN24 Digital Systems" class="hero-card__logo">
+
+                          <span class="hero-card__caption">DIGITAL EXPERIENCES</span>
+                        </div>
+
+
+                        <div class="hero-card__bottom">
+                            <span>DESIGN</span>
+                            <span>DEVELOPMENT</span>
+                            <span>INNOVATION</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-floating hero-floating--one">
+                        <i data-lucide="code-2"></i>
+                        <span>Desarrollo web</span>
+                    </div>
+
+                    <div class="hero-floating hero-floating--two">
+                        <i data-lucide="layers-3"></i>
+                        <span>Software a medida</span>
+                    </div>
+
+                    <div class="hero-floating hero-floating--three">
+                        <i data-lucide="workflow"></i>
+                        <span>Soluciones digitales</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero__scroll">
+                <span>DESCUBRE AN24</span>
+                <i data-lucide="arrow-down"></i>
+            </div>
+
+        </section>
+
+
+<!-- SERVICIOS -->
+<section class="services section" id="servicios">
+    <div class="container">
+
+        <div class="section-heading services__heading">
+            <span class="section-eyebrow">QUÉ HACEMOS</span>
+            <h2>Transformamos ideas en <span class="text-gradient">soluciones digitales.</span></h2>
+            <p>
+                Diseñamos y desarrollamos tecnología que ayuda a las empresas
+                a trabajar mejor, conectar con sus clientes y crecer.
+            </p>
+        </div>
+
+        <div class="services__grid">
+
+            <!-- SERVICIO 01 -->
+            <article class="service-card">
+                <div class="service-card__top">
+                    <div class="service-card__icon">
+                        <i data-lucide="monitor-smartphone"></i>
+                    </div>
+                    <span class="service-card__number">01</span>
+                </div>
+
+                <div class="service-card__content">
+                    <span class="service-card__category">PRESENCIA DIGITAL</span>
+                    <h3>Desarrollo web</h3>
+                    <p>
+                        Creamos páginas web modernas, rápidas y adaptables
+                        que comunican el valor de tu marca y atraen clientes.
+                    </p>
+                </div>
+
+                <a href="#contacto" class="service-card__link">
+                    Conversemos
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+            </article>
+
+            <!-- SERVICIO 02 -->
+            <article class="service-card">
+                <div class="service-card__top">
+                    <div class="service-card__icon">
+                        <i data-lucide="code-2"></i>
+                    </div>
+                    <span class="service-card__number">02</span>
+                </div>
+
+                <div class="service-card__content">
+                    <span class="service-card__category">TECNOLOGÍA</span>
+                    <h3>Software a medida</h3>
+                    <p>
+                        Desarrollamos soluciones adaptadas a los procesos,
+                        necesidades y objetivos de cada empresa.
+                    </p>
+                </div>
+
+                <a href="#contacto" class="service-card__link">
+                    Conversemos
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+            </article>
+
+            <!-- SERVICIO 03 -->
+            <article class="service-card">
+                <div class="service-card__top">
+                    <div class="service-card__icon">
+                        <i data-lucide="shopping-bag"></i>
+                    </div>
+                    <span class="service-card__number">03</span>
+                </div>
+
+                <div class="service-card__content">
+                    <span class="service-card__category">COMERCIO DIGITAL</span>
+                    <h3>Comercio electrónico</h3>
+                    <p>
+                        Creamos tiendas virtuales para mostrar productos,
+                        recibir pedidos y gestionar ventas por internet.
+                    </p>
+                </div>
+
+                <a href="#contacto" class="service-card__link">
+                    Conversemos
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+            </article>
+
+            <!-- SERVICIO 04 -->
+            <article class="service-card">
+                <div class="service-card__top">
+                    <div class="service-card__icon">
+                        <i data-lucide="workflow"></i>
+                    </div>
+                    <span class="service-card__number">04</span>
+                </div>
+
+                <div class="service-card__content">
+                    <span class="service-card__category">OPTIMIZACIÓN</span>
+                    <h3>Automatización</h3>
+                    <p>
+                        Simplificamos tareas y conectamos procesos para
+                        reducir trabajo manual y mejorar la eficiencia.
+                    </p>
+                </div>
+
+                <a href="#contacto" class="service-card__link">
+                    Conversemos
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- PRODUCTOS -->
+<section class="products section" id="productos">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-eyebrow">NUESTRAS SOLUCIONES</span>
+            <h2>Herramientas digitales para negocios reales.</h2>
+            <p>Explora algunas de las soluciones que podemos desarrollar para tu empresa.</p>
+        </div>
+
+        <div class="products__grid">
+
+            <!-- 01 CRM -->
+            <article class="product-card" data-product="crm">
+
+                <div class="product-card__visual">
+                    <div class="product-demo product-demo--crm">
+
+                        <div class="demo-sidebar">
+                            <span class="demo-brand">AN24<span>.</span></span>
+                            <span class="demo-nav demo-nav--active">◈</span>
+                            <span class="demo-nav">▤</span>
+                            <span class="demo-nav">◷</span>
+                            <span class="demo-nav">⚙</span>
+                        </div>
+
+                        <div class="demo-main">
+                            <div class="demo-topbar">
+                                <span>Panel comercial</span>
+                                <span class="demo-avatar">A</span>
+                            </div>
+
+                            <div class="demo-welcome">
+                                <strong>Resumen general</strong>
+                                <small>Actividad comercial</small>
+                            </div>
+
+                            <div class="demo-stats">
+                                <div class="demo-stat">
+                                    <small>Clientes</small>
+                                    <strong>1,284</strong>
+                                    <span>+12.8%</span>
+                                </div>
+                                <div class="demo-stat">
+                                    <small>Ventas</small>
+                                    <strong> S/ 8.4k</strong>
+                                    <span>+8.2%</span>
+                                </div>
+                            </div>
+
+                            <div class="demo-chart">
+                                <div class="demo-chart__heading">
+                                    <span>Rendimiento</span>
+                                    <small>Últimos meses</small>
+                                </div>
+                                <div class="demo-chart__bars">
+                                    <i style="--bar:35%"></i>
+                                    <i style="--bar:55%"></i>
+                                    <i style="--bar:43%"></i>
+                                    <i style="--bar:72%"></i>
+                                    <i style="--bar:60%"></i>
+                                    <i style="--bar:90%"></i>
+                                    <i style="--bar:76%"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <span>01 / GESTIÓN</span>
+                <h3>CRM & Ventas</h3>
+                <p>Centraliza clientes, oportunidades y procesos comerciales en un solo lugar.</p>
+
+            </article>
+
+            <!-- 02 INVENTARIOS -->
+            <article class="product-card" data-product="inventory">
+
+                <div class="product-card__visual">
+                    <div class="product-demo product-demo--inventory">
+
+                        <div class="demo-sidebar">
+                            <span class="demo-brand">AN24<span>.</span></span>
+                            <span class="demo-nav">◈</span>
+                            <span class="demo-nav demo-nav--active">▤</span>
+                            <span class="demo-nav">◷</span>
+                            <span class="demo-nav">⚙</span>
+                        </div>
+
+                        <div class="demo-main">
+                            <div class="demo-topbar">
+                                <span>Control de inventario</span>
+                                <span class="demo-avatar">A</span>
+                            </div>
+
+                            <div class="demo-welcome">
+                                <strong>Inventario general</strong>
+                                <small>Estado de tus productos</small>
+                            </div>
+
+                            <div class="inventory-stats">
+                                <div class="demo-stat">
+                                    <small>Productos</small>
+                                    <strong>856</strong>
+                                </div>
+                                <div class="demo-stat">
+                                    <small>Stock bajo</small>
+                                    <strong class="demo-warning">12</strong>
+                                </div>
+                            </div>
+
+                            <div class="demo-table">
+                                <div class="demo-table__row demo-table__head">
+                                    <span>Producto</span>
+                                    <span>Stock</span>
+                                    <span>Estado</span>
+                                </div>
+                                <div class="demo-table__row">
+                                    <span>Producto A</span>
+                                    <span>120</span>
+                                    <i class="demo-status"></i>
+                                </div>
+                                <div class="demo-table__row">
+                                    <span>Producto B</span>
+                                    <span>08</span>
+                                    <i class="demo-status demo-status--warning"></i>
+                                </div>
+                                <div class="demo-table__row">
+                                    <span>Producto C</span>
+                                    <span>245</span>
+                                    <i class="demo-status"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <span>02 / CONTROL</span>
+                <h3>Inventarios</h3>
+                <p>Controla productos, existencias, movimientos y alertas de stock.</p>
+
+            </article>
+
+            <!-- 03 RESERVAS -->
+            <article class="product-card" data-product="booking">
+
+                <div class="product-card__visual">
+                    <div class="product-demo product-demo--booking">
+
+                        <div class="demo-sidebar">
+                            <span class="demo-brand">AN24<span>.</span></span>
+                            <span class="demo-nav">◈</span>
+                            <span class="demo-nav">▤</span>
+                            <span class="demo-nav demo-nav--active">◷</span>
+                            <span class="demo-nav">⚙</span>
+                        </div>
+
+                        <div class="demo-main">
+                            <div class="demo-topbar">
+                                <span>Agenda de reservas</span>
+                                <span class="demo-avatar">A</span>
+                            </div>
+
+                            <div class="demo-welcome">
+                                <strong>Calendario</strong>
+                                <small>Disponibilidad semanal</small>
+                            </div>
+
+                            <div class="booking-calendar">
+                                <div class="booking-calendar__days">
+                                    <span>LUN</span>
+                                    <span>MAR</span>
+                                    <span>MIE</span>
+                                    <span>JUE</span>
+                                    <span>VIE</span>
+                                    <span>SAB</span>
+                                </div>
+
+                                <div class="booking-calendar__dates">
+                                    <span>08</span>
+                                    <span class="selected">09</span>
+                                    <span>10</span>
+                                    <span>11</span>
+                                    <span>12</span>
+                                    <span>13</span>
+                                </div>
+                            </div>
+
+                            <div class="booking-appointments">
+                                <div>
+                                    <i></i>
+                                    <span>09:00 - Reserva confirmada</span>
+                                </div>
+                                <div>
+                                    <i></i>
+                                    <span>11:30 - Nueva reserva</span>
+                                </div>
+                                <div>
+                                    <i class="pending"></i>
+                                    <span>15:00 - Pendiente</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <span>03 / RESERVAS</span>
+                <h3>Reservas online</h3>
+                <p>Administra citas, horarios, disponibilidad y reservas desde una plataforma.</p>
+
+            </article>
+
+            <!-- 04 ECOMMERCE -->
+            <article class="product-card" data-product="commerce">
+
+                <div class="product-card__visual">
+                    <div class="product-demo product-demo--commerce">
+
+                        <div class="demo-sidebar">
+                            <span class="demo-brand">AN24<span>.</span></span>
+                            <span class="demo-nav">◈</span>
+                            <span class="demo-nav demo-nav--active">▤</span>
+                            <span class="demo-nav">◷</span>
+                            <span class="demo-nav">⚙</span>
+                        </div>
+
+                        <div class="demo-main">
+                            <div class="demo-topbar">
+                                <span>Panel de ventas</span>
+                                <span class="demo-avatar">A</span>
+                            </div>
+
+                            <div class="demo-welcome">
+                                <strong>Tu tienda online</strong>
+                                <small>Resumen de actividad</small>
+                            </div>
+
+                            <div class="commerce-summary">
+                                <div>
+                                    <small>Ingresos</small>
+                                    <strong>S/ 12,850</strong>
+                                    <span>+16.4%</span>
+                                </div>
+                                <div>
+                                    <small>Pedidos</small>
+                                    <strong>248</strong>
+                                </div>
+                            </div>
+
+                            <div class="commerce-orders">
+                                <div class="demo-table__row demo-table__head">
+                                    <span>Pedido</span>
+                                    <span>Importe</span>
+                                    <span>Estado</span>
+                                </div>
+                                <div class="demo-table__row">
+                                    <span>#1024</span>
+                                    <span>S/ 180</span>
+                                    <i class="demo-status"></i>
+                                </div>
+                                <div class="demo-table__row">
+                                    <span>#1025</span>
+                                    <span>S/ 250</span>
+                                    <i class="demo-status"></i>
+                                </div>
+                                <div class="demo-table__row">
+                                    <span>#1026</span>
+                                    <span>S/ 95</span>
+                                    <i class="demo-status demo-status--warning"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <span>04 / VENTAS</span>
+                <h3>E-commerce</h3>
+                <p>Administra catálogos, pedidos y ventas de tu tienda digital.</p>
+
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- PROYECTOS -->
+<section class="projects section" id="proyectos">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-eyebrow">NUESTRO TRABAJO</span>
+            <h2>Ideas que toman forma digital.</h2>
+            <p>
+                Conoce algunos de los proyectos y experiencias
+                digitales de AN24.
+            </p>
+        </div>
+
+        <div class="projects__grid">
+
+            <!-- PROYECTO MEGATRAZO -->
+            <article class="project-card">
+
+                <div class="project-card__image">
+                    <img
+                        src="assets/img/projects/megatrazo.JPG"
+                        alt="Diseño web del proyecto Megatrazo"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="project-card__info">
+                    <span>DISEÑO Y DESARROLLO WEB</span>
+                    <h3>Megatrazo</h3>
+                </div>
+
+            </article>
+
+            <!-- PRÓXIMOS PROYECTOS AN24 -->
+            <article class="project-card project-card--placeholder">
+
+                <div class="project-card__image project-card__image--placeholder">
+                    <img
+                        src="assets/img/logo/logo.png"
+                        alt="Logotipo de AN24"
+                        class="project-card__placeholder-logo"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="project-card__info">
+                    <span>PRÓXIMAMENTE</span>
+                    <h3>Nuevos proyectos</h3>
+                </div>
+
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+
+        <!-- PROCESO -->
+        <section class="process section" id="proceso">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-eyebrow">NUESTRA METODOLOGÍA</span>
+                    <h2>De la idea al resultado.</h2>
+                </div>
+
+                <div class="process__grid">
+                    <article class="process-step">
+                        <span>01</span>
+                        <h3>Descubrimiento</h3>
+                        <p>Entendemos tu negocio y tus objetivos.</p>
+                    </article>
+                    <article class="process-step">
+                        <span>02</span>
+                        <h3>Diseño</h3>
+                        <p>Definimos la experiencia y arquitectura de la solución.</p>
+                    </article>
+                    <article class="process-step">
+                        <span>03</span>
+                        <h3>Desarrollo</h3>
+                        <p>Construimos, probamos y optimizamos.</p>
+                    </article>
+                    <article class="process-step">
+                        <span>04</span>
+                        <h3>Lanzamiento</h3>
+                        <p>Publicamos y acompañamos la puesta en marcha.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+<!-- NOSOTROS -->
+<section class="about section" id="nosotros">
+    <div class="container">
+
+        <div class="about__content">
+
+            <div class="about__text">
+                <span class="section-eyebrow">SOBRE AN24</span>
+
+                <h2>
+                    La tecnología debe impulsar
+                    <span>el crecimiento de tu negocio.</span>
+                </h2>
+
+                <p>
+                    En AN24 combinamos diseño, desarrollo de software
+                    y pensamiento estratégico para crear soluciones
+                    digitales que responden a necesidades reales.
+                </p>
+
+                <div class="about__values">
+
+                    <div class="about__value">
+                        <i data-lucide="lightbulb"></i>
+                        <span>Innovación</span>
+                    </div>
+
+                    <div class="about__value">
+                        <i data-lucide="target"></i>
+                        <span>Enfoque estratégico</span>
+                    </div>
+
+                    <div class="about__value">
+                        <i data-lucide="code-2"></i>
+                        <span>Desarrollo tecnológico</span>
+                    </div>
+
+                    <div class="about__value">
+                        <i data-lucide="shield-check"></i>
+                        <span>Calidad y compromiso</span>
+                    </div>
+
+                </div>
+
+                <a href="#contacto" class="button button--primary">
+                    Hablemos de tu proyecto
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+            </div>
+
+            <div class="about__visual">
+
+                <div class="about__visual-orb"></div>
+                <div class="about__visual-ring"></div>
+                <div class="about__visual-ring about__visual-ring--two"></div>
+
+                <div class="about__brand-card">
+                    <img
+                        src="assets/img/logo/logo.png"
+                        alt="AN24"
+                        loading="lazy"
+                    >
+                    <span>DIGITAL EXPERIENCES</span>
+                </div>
+
+                <div class="about__floating about__floating--one">
+                    <i data-lucide="layers-3"></i>
+                    <span>Diseño inteligente</span>
+                </div>
+
+                <div class="about__floating about__floating--two">
+                    <i data-lucide="cpu"></i>
+                    <span>Soluciones digitales</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- SOLUCIONES A MEDIDA -->
+<section class="custom-solutions section" id="soluciones">
+    <div class="container">
+
+        <div class="custom-solutions__content">
+
+            <div class="custom-solutions__text">
+                <span class="section-eyebrow">SOLUCIONES PERSONALIZADAS</span>
+
+                <h2>
+                    Tu proyecto no necesita un paquete.
+                    <span>Necesita la solución correcta.</span>
+                </h2>
+
+                <p>
+                    Cada negocio tiene objetivos y necesidades diferentes.
+                    Analizamos tu proyecto para diseñar una solución tecnológica
+                    adaptada a tus procesos, presupuesto y objetivos.
+                </p>
+
+                <a href="#contacto" class="button button--primary">
+                    Solicitar una cotización
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+            </div>
+
+            <div class="custom-solutions__features">
+
+                <article class="custom-solutions__item">
+                    <i data-lucide="search"></i>
+                    <div>
+                        <h3>Analizamos tu necesidad</h3>
+                        <p>Entendemos tu negocio y el problema que necesitas resolver.</p>
+                    </div>
+                </article>
+
+                <article class="custom-solutions__item">
+                    <i data-lucide="puzzle"></i>
+                    <div>
+                        <h3>Diseñamos la solución</h3>
+                        <p>Definimos funcionalidades, tecnología y alcance.</p>
+                    </div>
+                </article>
+
+                <article class="custom-solutions__item">
+                    <i data-lucide="file-check"></i>
+                    <div>
+                        <h3>Preparamos tu propuesta</h3>
+                        <p>Recibes una cotización según los requerimientos de tu proyecto.</p>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+        <!-- TESTIMONIOS -->
+        <section class="testimonials section" id="testimonios">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-eyebrow">CONFIANZA</span>
+                    <h2>Relaciones construidas con resultados.</h2>
+                </div>
+                <p class="testimonials__empty">
+                    Muy pronto compartiremos las experiencias de nuestros clientes.
+                </p>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq section" id="faq">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-eyebrow">PREGUNTAS FRECUENTES</span>
+                    <h2>Resolvemos tus dudas.</h2>
+                </div>
+
+                <div class="faq__list">
+                    <article class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            ¿Qué tipo de proyectos desarrolla AN24?
+                            <i data-lucide="plus"></i>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Desarrollamos páginas web, ecommerce y sistemas personalizados para negocios.</p>
+                        </div>
+                    </article>
+
+                    <article class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            ¿Puedo solicitar un sistema personalizado?
+                            <i data-lucide="plus"></i>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Sí. Podemos evaluar los procesos y necesidades de tu empresa para diseñar una solución.</p>
+                        </div>
+                    </article>
+
+                    <article class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false">
+                            ¿Ofrecen mantenimiento?
+                            <i data-lucide="plus"></i>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Podemos ofrecer planes de mantenimiento y soporte según las necesidades del proyecto.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="contact section" id="contacto">
+            <div class="container">
+                <div class="contact__content">
+                    <span class="section-eyebrow">EMPECEMOS</span>
+                    <h2>Tu próxima idea merece convertirse en realidad.</h2>
+                    <p>Cuéntanos qué necesitas y exploremos cómo podemos ayudarte.</p>
+
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nombre</label>
+                            <input type="text" id="name" name="name"
+                                   placeholder="Tu nombre" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" name="email"
+                                   placeholder="tu@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Servicio de interés</label>
+                            <select id="service" name="service" required>
+                                <option value="">Selecciona un servicio</option>
+                                <option value="Desarrollo web">Desarrollo web</option>
+                                <option value="Software a medida">Software a medida</option>
+                                <option value="E-commerce">E-commerce</option>
+                                <option value="Automatización">Automatización</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Cuéntanos tu proyecto</label>
+                            <textarea id="message" name="message"
+                                      placeholder="Describe brevemente tu idea..."
+                                      required></textarea>
+                        </div>
+
+                        <button type="submit" class="button button--primary">
+                            Enviar consulta
+                            <i data-lucide="arrow-up-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+
+<!-- REDES SOCIALES -->
+<section class="social section" id="redes">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-eyebrow">SIGAMOS CONECTADOS</span>
+            <h2>Conectemos más allá de la web.</h2>
+            <p>
+                Síguenos y descubre las novedades, proyectos
+                y soluciones digitales de AN24.
+            </p>
+        </div>
+
+        <div class="social__grid">
+
+            <!-- INSTAGRAM -->
+            <a
+                href="https://www.instagram.com/an24peru/"
+                class="social-card social-card--instagram"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visitar Instagram de AN24"
+            >
+                <div class="social-card__top">
+                    
+                <div class="social-card__icon">
+                 <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"/>
+                 <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+                 <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+                 </svg>
+                </div>
+
+                    <span class="social-card__label">RED SOCIAL</span>
+                </div>
+
+                <div class="social-card__content">
+                    <h3>Instagram</h3>
+                    <p>
+                        Conoce nuestros proyectos, novedades
+                        y el lado creativo de AN24.
+                    </p>
+                    <span class="social-card__username">@an24peru</span>
+                </div>
+
+                <div class="social-card__footer">
+                    <span>Visitar perfil</span>
+                    <i data-lucide="arrow-up-right"></i>
+                </div>
+            </a>
+
+            <!-- LINKEDIN -->
+            <a
+                href="https://www.linkedin.com/company/146884099/"
+                class="social-card social-card--linkedin"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visitar página de LinkedIn de AN24"
+            >
+                <div class="social-card__top">
+                    
+                <div class="social-card__icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                 <path d="M5.2 3.5a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM3.3 9.3h3.8v11.4H3.3V9.3Zm6.1 0H13v1.6h.1c.5-.9 1.7-1.9 3.6-1.9 3.9 0 4.6 2.5 4.6 5.7v6h-3.8v-5.3c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9v5.4H9.4V9.3Z"/>
+                </svg>
+                </div>
+
+                    <span class="social-card__label">RED PROFESIONAL</span>
+                </div>
+
+                <div class="social-card__content">
+                    <h3>LinkedIn</h3>
+                    <p>
+                        Conoce nuestra visión empresarial,
+                        soluciones y novedades tecnológicas.
+                    </p>
+                    <span class="social-card__username">AN24 Perú</span>
+                </div>
+
+                <div class="social-card__footer">
+                    <span>Visitar página</span>
+                    <i data-lucide="arrow-up-right"></i>
+                </div>
+            </a>
+
+        </div>
+    </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer__main">
+
+            <!-- MARCA -->
+            <div class="footer__brand">
+                <a href="#inicio" class="footer__logo">
+                    <img src="assets/img/logo/logo.png" alt="AN24">
+                </a>
+
+                <p>
+                    Tecnología, diseño e innovación para
+                    impulsar negocios y transformar ideas
+                    en soluciones digitales.
+                </p>
+
+                <!-- REDES SOCIALES -->
+                <div class="footer__social">
+
+                    <!-- INSTAGRAM -->
+                    <a
+                        href="https://www.instagram.com/an24peru/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Instagram de AN24"
+                    >
+                        <svg viewBox="0 0 24 24"
+                             xmlns="http://www.w3.org/2000/svg"
+                             fill="none"
+                             aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="5"
+                                  stroke="currentColor" stroke-width="2"/>
+                            <circle cx="12" cy="12" r="4"
+                                    stroke="currentColor" stroke-width="2"/>
+                            <circle cx="17.5" cy="6.5" r="1.2"
+                                    fill="currentColor"/>
+                        </svg>
+                    </a>
+
+                    <!-- LINKEDIN -->
+                    <a
+                        href="https://www.linkedin.com/company/146884099/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn de AN24"
+                    >
+                        <svg viewBox="0 0 24 24"
+                             xmlns="http://www.w3.org/2000/svg"
+                             fill="currentColor"
+                             aria-hidden="true">
+                            <path d="M5.2 3.5a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM3.3 9.3h3.8v11.4H3.3V9.3Zm6.1 0H13v1.6h.1c.5-.9 1.7-1.9 3.6-1.9 3.9 0 4.6 2.5 4.6 5.7v6h-3.8v-5.3c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9v5.4H9.4V9.3Z"/>
+                        </svg>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- NAVEGACIÓN -->
+            <div class="footer__column">
+                <h3>Explora</h3>
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#productos">Soluciones</a>
+                <a href="#proyectos">Proyectos</a>
+            </div>
+
+            <!-- EMPRESA -->
+            <div class="footer__column">
+                <h3>AN24</h3>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#proceso">Nuestro proceso</a>
+                <a href="#soluciones">Cotizaciones</a>
+                <a href="#faq">Preguntas frecuentes</a>
+            </div>
+
+            <!-- CONTACTO -->
+            <div class="footer__column footer__column--contact">
+                <h3>Hablemos</h3>
+                <p>¿Tienes una idea o proyecto en mente?</p>
+
+                <a href="#contacto" class="footer__contact-link">
+                    Solicitar cotización
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+
+                <a
+                    href="https://wa.me/51998879649"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    WhatsApp: +51 998 879 649
+                </a>
+            </div>
+
+        </div>
+
+        <!-- BOTTOM -->
+        <div class="footer__bottom">
+
+            <span>
+                © <span id="current-year"></span> AN24.
+                Todos los derechos reservados.
+            </span>
+
+            <span class="footer__bottom-text">
+                Diseñado para impulsar tu negocio.
+            </span>
+
+            <a href="#inicio" class="footer__back-top">
+                Volver arriba
+                <i data-lucide="arrow-up"></i>
+            </a>
+
+        </div>
+
+    </div>
+</footer>
+
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a
+    href="https://wa.me/51998879649?text=Hola%20AN24%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar con AN24 por WhatsApp"
+>
+    <svg
+        viewBox="0 0 32 32"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+    >
+        <path
+            fill="currentColor"
+            d="M16.02 3C8.86 3 3.04 8.79 3.04 15.92c0 2.28.6 4.5 1.74 6.46L3 29l6.8-1.78a13.06 13.06 0 0 0 6.21 1.57h.01c7.15 0 12.97-5.8 12.97-12.93A12.83 12.83 0 0 0 16.02 3Zm0 23.6h-.01a10.8 10.8 0 0 1-5.5-1.5l-.4-.24-4.03 1.05 1.08-3.91-.26-.41a10.63 10.63 0 0 1-1.64-5.67c0-5.91 4.83-10.72 10.77-10.72 2.87 0 5.57 1.12 7.6 3.15a10.62 10.62 0 0 1 3.15 7.57c0 5.91-4.83 10.72-10.76 10.72Zm5.9-8.03c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.73.16-.21.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.32-.16-1.35-.5-2.57-1.6-.95-.84-1.59-1.88-1.78-2.2-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.53.1-.22.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.68s1.16 3.1 1.32 3.31c.16.21 2.28 3.47 5.52 4.87.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.54.27-.76.27-1.41.19-1.55-.08-.13-.3-.21-.62-.37Z"
+        />
+    </svg>
+
+    <span class="whatsapp-float__tooltip">¿Hablamos?</span>
+</a>
+
+
+</body>
+</html>

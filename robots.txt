@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andresv241218.github.io/AN24/sitemap.xml

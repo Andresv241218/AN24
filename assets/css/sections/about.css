@@ -1,0 +1,322 @@
+
+/* ========================================
+   AN24 - ABOUT SECTION
+======================================== */
+
+.about {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.about::before {
+    content: "";
+    position: absolute;
+    top: 10%;
+    right: -180px;
+    width: 480px;
+    height: 480px;
+    background: radial-gradient(
+        circle,
+        rgba(38, 121, 245, 0.12),
+        transparent 70%
+    );
+    filter: blur(40px);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.about__content {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 70px;
+}
+
+/* TEXT CONTENT */
+
+.about__text {
+    max-width: 620px;
+}
+
+.about__text h2 {
+    margin: 18px 0 22px;
+    color: var(--color-text);
+    font-family: var(--font-heading);
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -1.8px;
+}
+
+.about__text h2 span {
+    color: var(--color-primary-light);
+}
+
+.about__text > p {
+    max-width: 540px;
+    margin-bottom: 28px;
+    color: var(--color-text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* VALUES */
+
+.about__values {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 30px 0;
+}
+
+.about__value {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 13px;
+    background: rgba(17, 29, 50, 0.65);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+}
+
+.about__value i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    color: var(--color-primary-light);
+    background: rgba(38, 121, 245, 0.13);
+    border-radius: 9px;
+}
+
+.about__value svg {
+    width: 17px;
+    height: 17px;
+}
+
+.about__value span {
+    color: var(--color-secondary);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* VISUAL COMPOSITION */
+
+.about__visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 420px;
+}
+
+.about__visual-orb {
+    position: absolute;
+    width: 290px;
+    height: 290px;
+    background: radial-gradient(
+        circle,
+        rgba(38, 121, 245, 0.30),
+        rgba(38, 121, 245, 0.04) 55%,
+        transparent 75%
+    );
+    border-radius: 50%;
+    filter: blur(10px);
+}
+
+.about__visual-ring {
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    border: 1px solid rgba(96, 165, 250, 0.18);
+    border-radius: 50%;
+    transform: rotate(-25deg) scaleY(0.65);
+}
+
+.about__visual-ring--two {
+    width: 390px;
+    height: 390px;
+    transform: rotate(55deg) scaleY(0.65);
+    border-color: rgba(96, 165, 250, 0.10);
+}
+
+/* CENTRAL BRAND CARD */
+
+.about__brand-card {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 235px;
+    min-height: 205px;
+    padding: 25px;
+    background: linear-gradient(
+        145deg,
+        rgba(25, 43, 69, 0.96),
+        rgba(8, 13, 24, 0.98)
+    );
+    border: 1px solid rgba(96, 165, 250, 0.28);
+    border-radius: 24px;
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.35),
+        0 0 50px rgba(38, 121, 245, 0.10);
+}
+
+.about__brand-card img {
+    display: block;
+    width: 170px;
+    height: 90px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.about__brand-card span {
+    color: var(--color-text-muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* FLOATING LABELS */
+
+.about__floating {
+    position: absolute;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 16px;
+    background: rgba(17, 29, 50, 0.92);
+    border: 1px solid rgba(170, 183, 204, 0.15);
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.20);
+    backdrop-filter: blur(12px);
+}
+
+.about__floating svg {
+    width: 19px;
+    height: 19px;
+    color: var(--color-primary-light);
+}
+
+.about__floating span {
+    color: var(--color-secondary);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.about__floating--one {
+    top: 55px;
+    left: 0;
+}
+
+.about__floating--two {
+    right: -5px;
+    bottom: 65px;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 1024px) {
+    .about__content {
+        gap: 35px;
+    }
+
+    .about__visual {
+        min-height: 360px;
+    }
+
+    .about__visual-ring {
+        width: 290px;
+        height: 290px;
+    }
+
+    .about__visual-ring--two {
+        width: 330px;
+        height: 330px;
+    }
+
+    .about__floating--one {
+        left: -5px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about__content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about__text {
+        max-width: 100%;
+    }
+
+    .about__visual {
+        min-height: 390px;
+    }
+
+    .about__floating--one {
+        left: 5%;
+    }
+
+    .about__floating--two {
+        right: 5%;
+    }
+}
+
+@media (max-width: 480px) {
+    .about__text h2 {
+        font-size: 32px;
+    }
+
+    .about__values {
+        grid-template-columns: 1fr;
+    }
+
+    .about__visual {
+        min-height: 330px;
+    }
+
+    .about__brand-card {
+        width: 195px;
+        min-height: 175px;
+    }
+
+    .about__brand-card img {
+        width: 145px;
+        height: 75px;
+    }
+
+    .about__visual-ring {
+        width: 250px;
+        height: 250px;
+    }
+
+    .about__visual-ring--two {
+        width: 285px;
+        height: 285px;
+    }
+
+    .about__floating {
+        padding: 10px;
+    }
+
+    .about__floating span {
+        font-size: 9px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .about__content,
+    .about__brand-card {
+        transition: none;
+    }
+}

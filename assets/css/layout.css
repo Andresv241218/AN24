@@ -1,0 +1,122 @@
+
+/* ========================================
+   AN24 - GLOBAL LAYOUT
+======================================== */
+
+/* CONTAINER */
+
+.container {
+    width: min(
+        calc(100% - (var(--container-padding) * 2)),
+        var(--container-width)
+    );
+
+    margin-inline: auto;
+}
+
+/* SECTIONS */
+
+.section {
+    position: relative;
+    padding-block: clamp(80px, 10vw, 140px);
+    overflow: hidden;
+}
+
+/* SECTION HEADING */
+
+.section-heading {
+    max-width: 760px;
+    margin-bottom: 64px;
+}
+
+.section-heading h2 {
+    margin-top: 18px;
+    margin-bottom: 20px;
+    max-width: 720px;
+}
+
+.section-heading p {
+    max-width: 600px;
+}
+
+/* GRID SYSTEM */
+
+.grid {
+    display: grid;
+    gap: 24px;
+}
+
+.grid--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grid--4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* FLEX UTILITIES */
+
+.flex {
+    display: flex;
+}
+
+.flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.flex-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* SPACING UTILITIES */
+
+.mt-auto {
+    margin-top: auto;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* RESPONSIVE LAYOUT */
+
+@media (max-width: 1024px) {
+    .grid--4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section-heading {
+        margin-bottom: 48px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: min(
+            calc(100% - 36px),
+            var(--container-width)
+        );
+    }
+
+    .grid--2,
+    .grid--3,
+    .grid--4 {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding-block: 80px;
+    }
+
+    .section-heading {
+        margin-bottom: 36px;
+    }
+}

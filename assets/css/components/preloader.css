@@ -1,0 +1,165 @@
+
+/* ========================================
+   AN24 - PRELOADER
+======================================== */
+
+.preloader {
+    position: fixed;
+    inset: 0;
+    z-index: var(--z-preloader);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(38, 121, 245, 0.10),
+            transparent 40%
+        ),
+        var(--color-background);
+
+    opacity: 1;
+    visibility: visible;
+
+    transition:
+        opacity 0.7s var(--transition-smooth),
+        visibility 0.7s ease;
+}
+
+/* EXIT ANIMATION */
+
+.preloader.is-hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+/* CONTENT */
+
+.preloader__content {
+    width: min(320px, calc(100% - 48px));
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+
+/* BRAND */
+
+.preloader__brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 32px;
+}
+
+.preloader__logo {
+    width: 150px;
+    height: auto;
+    max-height: 75px;
+    object-fit: contain;
+
+    filter: drop-shadow(
+        0 0 25px rgba(38, 121, 245, 0.20)
+    );
+}
+
+/* PROGRESS LINE */
+
+.preloader__line {
+    position: relative;
+
+    width: 180px;
+    height: 2px;
+
+    overflow: hidden;
+
+    background: rgba(255, 255, 255, 0.10);
+    border-radius: var(--radius-full);
+}
+
+.preloader__line span {
+    position: absolute;
+    inset: 0;
+
+    width: 35%;
+
+    background: var(--gradient-primary);
+    border-radius: inherit;
+
+    box-shadow: 0 0 15px var(--color-primary);
+
+    animation: preloader-progress 1.2s ease-in-out infinite;
+}
+
+/* MESSAGE */
+
+.preloader__message {
+    margin-top: 22px;
+
+    color: var(--color-text-secondary);
+
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+}
+
+/* BRAND CAPTION */
+
+.preloader__version {
+    margin-top: 12px;
+
+    color: var(--color-text-muted);
+
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+}
+
+/* PROGRESS ANIMATION */
+
+@keyframes preloader-progress {
+
+    0% {
+        transform: translateX(-110%);
+    }
+
+    100% {
+        transform: translateX(390%);
+    }
+
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 480px) {
+
+    .preloader__logo {
+        width: 125px;
+    }
+
+    .preloader__message {
+        font-size: 0.75rem;
+    }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .preloader__line span {
+        animation: none;
+        width: 100%;
+    }
+
+    .preloader {
+        transition: none;
+    }
+
+}

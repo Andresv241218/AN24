@@ -1,0 +1,242 @@
+
+/* ========================================
+   AN24 - PROJECTS SECTION
+======================================== */
+
+.projects {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.projects::before {
+    content: "";
+    position: absolute;
+    left: -180px;
+    top: 20%;
+    width: 420px;
+    height: 420px;
+    background: radial-gradient(
+        circle,
+        rgba(38, 121, 245, 0.09),
+        transparent 70%
+    );
+    filter: blur(35px);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.projects .section-heading {
+    max-width: 760px;
+    margin-bottom: 55px;
+}
+
+/* GRID */
+
+.projects__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* PROJECT CARD */
+
+.project-card {
+    min-width: 0;
+    overflow: hidden;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 22px;
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(38, 121, 245, 0.5);
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.22);
+}
+
+/* PROJECT IMAGE */
+
+.project-card__image {
+    position: relative;
+    height: 260px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(
+            circle at 50% 40%,
+            rgba(38, 121, 245, 0.15),
+            transparent 65%
+        ),
+        #0A1221;
+}
+
+/* Imagen de Megatrazo */
+
+.project-card__image > img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: top center;
+    transition: transform 0.7s ease;
+}
+
+.project-card:not(.project-card--placeholder):hover
+.project-card__image img {
+    transform: scale(1.045);
+}
+
+/* PROJECT INFORMATION */
+
+.project-card__info {
+    padding: 24px 25px 27px;
+}
+
+.project-card__info span {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--color-primary-light);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.project-card__info h3 {
+    color: var(--color-text);
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 600;
+}
+
+/* ========================================
+   PLACEHOLDER PROJECT - LOGO AN24
+======================================== */
+
+.project-card--placeholder
+.project-card__image--placeholder {
+    height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(38, 121, 245, 0.15),
+            transparent 65%
+        ),
+        #0A1221;
+}
+
+/* Logo oficial AN24 */
+
+.project-card__image--placeholder
+.project-card__placeholder-logo {
+    display: block;
+
+    width: 190px;
+    max-width: 55%;
+    height: 130px;
+    max-height: 130px;
+
+    object-fit: contain;
+    object-position: center;
+
+    padding: 8px;
+
+    transition: transform 0.4s ease;
+}
+
+.project-card--placeholder:hover
+.project-card__image--placeholder
+.project-card__placeholder-logo {
+    transform: scale(1.06);
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+    .projects__grid {
+        gap: 18px;
+    }
+
+    .project-card__image,
+    .project-card--placeholder
+    .project-card__image--placeholder {
+        height: 220px;
+    }
+
+    .project-card:not(.project-card--placeholder)
+    .project-card__image img {
+        height: 220px;
+    }
+
+    .project-card__info {
+        padding: 21px;
+    }
+
+    .project-card__image--placeholder
+    .project-card__placeholder-logo {
+        width: 170px;
+        height: 115px;
+    }
+}
+
+@media (max-width: 600px) {
+    .projects__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .project-card__image,
+    .project-card--placeholder
+    .project-card__image--placeholder {
+        height: 210px;
+    }
+
+    .project-card:not(.project-card--placeholder)
+    .project-card__image img {
+        height: 210px;
+    }
+
+    .project-card__image--placeholder
+    .project-card__placeholder-logo {
+        width: 155px;
+        height: 105px;
+    }
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .project-card,
+    .project-card__image img,
+    .project-card__placeholder-logo {
+        transition: none;
+    }
+
+    .project-card:hover {
+        transform: none;
+    }
+
+    .project-card:hover .project-card__image img,
+    .project-card:hover .project-card__placeholder-logo {
+        transform: none;
+    }
+}
